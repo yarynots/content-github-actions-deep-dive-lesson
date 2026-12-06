@@ -35,7 +35,7 @@ jobs:
     needs: build
     steps:
       - name: Download Artifact
-        uses: actions/download-artifact@latest
+        uses: actions/download-artifact@v8.0.2
         with:
           name: zipped-bundle
       - name: Configure AWS Credentials
