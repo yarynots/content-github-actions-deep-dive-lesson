@@ -101,7 +101,7 @@ jobs:
         run: |
           aws lambda update-function-code \
             --function-name my-function
-            --s3-bucket my-bucket-yarynots123
+            --s3-bucket amzn-s3-asdffda
             --s3-key ${{ github.sha }}.zip \
             --publish
           
