@@ -79,8 +79,8 @@ jobs:
       - name: Create test function
         run: |
             aws lambda create-function --function-name test-function \  
-                --code S3Bucket=YOUR_S3_BUCKET,S3Key=${{ github.sha }}.zip \  
-                --handler lambda_function.lambda_handler --runtime python3.8 \  
+                --code S3Bucket=amzn-s3-asdffda,S3Key=${{ github.sha }}.zip \  
+                --handler lambda_function.lambda_handler --runtime python3.15 \  
                 --role arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/my-lambda-role  
       - name: Wait 30 seconds  
         run: sleep 30  
