@@ -78,8 +78,8 @@ jobs:
       - name: Update function code
         run: |
           aws lambda update-function-code \
-            --function-name my-function
-            --s3-bucket amzn-s3-asdffda
+            --function-name my-function \
+            --s3-bucket amzn-s3-asdffda \
             --s3-key ${{ github.sha }}.zip \
             --publish
         
